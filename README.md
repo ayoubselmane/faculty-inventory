@@ -5,7 +5,6 @@
 ![Django](https://img.shields.io/badge/Django-5.0+-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![DRF](https://img.shields.io/badge/DRF-3.14+-red?style=for-the-badge&logo=django&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 A professional REST API for inventory management built with Django REST Framework, featuring JWT authentication and complete inventory tracking across multiple locations.
 
@@ -59,7 +58,7 @@ A professional REST API for inventory management built with Django REST Framewor
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/inventory-management-api.git
+git clone https://github.com/ayoubselmane/faculty-inventory.git
 cd inventory-management-api
 ```
 
